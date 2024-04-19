@@ -2,7 +2,7 @@ We received a lot of excellent feedback from the judges at Reality Hack, which c
 
 ## Identifying the Problem
 
-See a [presentation](https://docs.google.com/presentation/d/e/2PACX-1vQ8cqy0lS6zPXYV8J6oteYJ7pcZY4yqO-YCfziUISDO711a49kPASq8pBjabbazsHu95cKEXr3QFwbQ) we made during the bootcamp.
+See a [presentation](https://docs.google.com/presentation/d/1UcX9gPStJoxnaW7__h-Txg5j-Hh7pM3DLLWM6DVTWcs/edit?usp=drive_link) we made during the bootcamp.
 
 Our first task was to identify our initial target customer and the "hair-on-fire" problem we were proposing to solve for them with our idea. We decided to focus on a specific type of community engagement in NYC that drew our attention: participatory budgeting. And our question: how could AR help facilitate communication between local district representatives and their constituents about important decision-making processes? 
 
