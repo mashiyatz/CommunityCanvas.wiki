@@ -4,14 +4,6 @@
 
 This page is maintained by Mashi! I'll be updating regularly with notes and videos showing our progress.
 
-## Timeline
-
-1. [MIT Reality Hack (Jan 25-29)](/mit-reality-hack.md)
-2. [NYU Startup Bootcamp (Feb 16 - Mar 1)](/nyu-startup-bootcamp.md)
-3. [ITP User Testing & Alumni Feedback (Feb 28 - Mar 13)](/itp-user-testing-alum-feedback.md)
-4. [NYC Open Data Week (Mar 17-24)](/nyc-open-data-week.md)
-5. [LATEST: Preparing for PB 2024 (Mar 25 - Apr 6)](/preparing-for-pb.md)
-
 ## Who are we? 
 
 We're a group of graduate students from NYU ITP, with backgrounds in physics, film, architecture, computer science, and media arts. We began this project in January 2024 at MIT Reality Hack, where we used the Snapdragon Spaces SDK for Unity and Lenovo ThinkReality A3 smart glasses to design our earliest version of Community Canvas. We were recognized as finalists, and won Best Application of Snapdragon Spaces, but after receiving such great feedback from judges, mentors, and fellow hackers, we realized our work wasn't finished yet! 
